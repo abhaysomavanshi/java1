@@ -1,18 +1,20 @@
 
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Instagram</title>
-</head>
+public class Main {
+    public static void main(String[] args) {
 
-<body>
-    <h1>Instagram</h1>
-    <h3>youtube/<h3>
-    <hr>
+        String version = "1.0";
 
-    <h2>HOME</h2>
-    <h2>SEARCH</h2>
-    <h3>ADD REELS</h3>
-    <h3>SHARE</h3>
-</body>
-</html>
+        System.out.println("================================");
+        System.out.println("       JAVA APPLICATION");
+        System.out.println("================================");
+
+        System.out.println("Welcome to Java Docker Project");
+        System.out.println("Application Version: " + version);
+        System.out.println("Developer: Abhay");
+        System.out.println("Technology: Java");
+        System.out.println("Status: Successfully Running");
+
+        System.out.println("================================");
+        System.out.println("Version 1.0 Deployment Complete!");
+    }
+}
